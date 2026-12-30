@@ -1,0 +1,162 @@
+@font-face {
+    font-family: 'minha fonte';
+    src: url(fontes/idroid.otf) format(opentype);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'minha fonte';
+    background-color: #84E1AD;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-indent: 1.5em;
+    line-height: 1.6;
+    text-align: justify;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+header{
+    background-image: linear-gradient(to bottom, #44ff98,#40ee8e, #3ad681, #2ca161, #2c9e5f, #25864f, #1d683f, #1A5C38, #113b24);
+    padding: 5px;
+    
+}
+
+header > h1{
+    padding: 5px;
+    text-align: center;
+    color: white;
+    font-family: 'Bebas Neue', sans-serif;
+    margin-bottom: 9px;
+}
+
+header > p{
+    padding: 5px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.74);
+    font-family: 'Bebas Neue', sans-serif;
+    margin-bottom: 35px;
+}
+
+header > nav > a{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 9px;
+}
+
+main{ /**/
+    background-color: white;
+    max-width: 900px;
+    margin: auto;
+    box-sizing: border-box;
+    border-radius: 0 0 10px 10px;
+}
+
+main > section > h1{
+    color: #2a583f;
+    margin-bottom: 20px;
+    padding: 1rem;
+    
+}
+
+section > h2{
+    color: #2a583f;
+    background-image: linear-gradient(to right, #63d395ad, #2e644600);
+    margin-top: 10px;
+    margin-left: 16px;
+    margin-bottom: 15px;
+}
+
+span{
+    color: #168645;
+}
+
+.img-1{
+    width: 100%;
+}
+
+.img-2{
+    width: 100%;
+}
+
+.img-3{
+    display: block; /* Deixando a imagem em formato de bloco para conseguirmos centraliza-lá */
+    margin: auto;
+    width: 50%;
+}
+
+#video{
+    margin: 20px 0;
+    background-color: #1A5C38;
+}
+
+.img-4{
+    display: block;
+    width: 90%; /* Ocupa 90% da tela, sobrando 5% de espaço de cada lado */
+    margin: 0 auto;    /* Centraliza na horizontal */
+    aspect-ratio: 16 / 9; /* Mantém o formato widescreen do vídeo */
+    padding: 25px 0;
+}
+
+#final > div > h3{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    color: white;
+    background-color: #2FA866;
+}
+
+#final > div{
+    border-radius: 10px;
+    margin: 16px;
+    background-color: #2fa86546;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+#final > div > h3 {
+    border-radius: 10px 10px 0 0;
+}
+
+#final > div > p{
+    margin: 14px 0;
+}
+
+
+#pFinal{
+    padding-bottom: 27px;
+}
+
+footer > p{
+    margin-top: 15px;
+    color: white;
+    background-color: #1A5C38;
+    text-align: center;
+}
+
+.lista > li{
+    list-style-position: inside;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.lista > li > a{
+    color: black;
+}
+
+#container {
+    margin-left: 30px;
+    padding: 12px;
+    display: flex;
+    gap: 4em;
+}
